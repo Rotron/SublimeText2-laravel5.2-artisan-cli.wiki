@@ -1,1 +1,0 @@
-![Commands](http://recordit.co/T9mQd0gQK6)
